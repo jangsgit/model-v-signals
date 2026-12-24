@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "signal_date": "2026-12-24",
+  "recorded_at": "2026-12-24T18:18:04+09:00",
+  "scope": "조합·신호일·담기/비우기·비중만 공개해요. 종목·가격은 회원에게만 보여요.",
+  "rule": "신호는 장 마감 뒤 그날 종가로 계산하고, 가상 매매는 다음 거래일 종가로 해요.",
+  "ledger": "https://modelv.kr/record/signals",
+  "prev_file": "days/2026/2026-12-18.json",
+  "prev_sha256": "0cfe3be79c517780c62a63b99e3483d41263263df000874066ca1be512f075a7",
+  "combos": [
+    {
+      "id": "trend60-5asset",
+      "name": "사계절 신호등 · 기본 (5가지 골고루)",
+      "on_shelf": true,
+      "invested_pct": 40.0,
+      "cash_pct": 60.0,
+      "changes": []
+    },
+    {
+      "id": "samsung-dollar-trend60",
+      "name": "사계절 신호등 · 기존 (삼성전자+달러)",
+      "on_shelf": true,
+      "invested_pct": 50.0,
+      "cash_pct": 50.0,
+      "changes": []
+    },
+    {
+      "id": "hynix-dollar-trend60",
+      "name": "사계절 신호등 · 집중 (SK하이닉스+달러)",
+      "on_shelf": true,
+      "invested_pct": 50.0,
+      "cash_pct": 50.0,
+      "changes": []
+    },
+    {
+      "id": "us-tech-gold-trend60",
+      "name": "사계절 신호등 · 보수 (미국 주식+기술주+금)",
+      "on_shelf": true,
+      "invested_pct": 0.0,
+      "cash_pct": 100.0,
+      "changes": []
+    },
+    {
+      "id": "growth-tech-samsung-trend60",
+      "name": "사계절 신호등 · 성장 (미국 기술주+삼성전자)",
+      "on_shelf": true,
+      "invested_pct": 0.0,
+      "cash_pct": 100.0,
+      "changes": []
+    },
+    {
+      "id": "stable-mix4-trend60",
+      "name": "사계절 신호등 · 중립 (한국 헬스케어·고배당·미국 반도체·미국 국채)",
+      "on_shelf": true,
+      "invested_pct": 50.0,
+      "cash_pct": 50.0,
+      "changes": []
+    },
+    {
+      "id": "income-mix4-trend60",
+      "name": "사계절 신호등 · 기존 (증권·한국 헬스케어·미국 배당·미국 반도체)",
+      "on_shelf": true,
+      "invested_pct": 75.0,
+      "cash_pct": 25.0,
+      "changes": [
+        {
+          "action": "담기",
+          "from_pct": 0.0,
+          "to_pct": 25.0
+        },
+        {
+          "action": "담기",
+          "from_pct": 0.0,
+          "to_pct": 25.0
+        }
+      ]
+    },
+    {
+      "id": "blend2-rebal50-trend50",
+      "name": "반반 균형 · 보수 (미국 기술주·주식·금·단기채권)",
+      "on_shelf": true,
+      "invested_pct": 50.0,
+      "cash_pct": 50.0,
+      "changes": []
+    },
+    {
+      "id": "blend2-trend50-safe50",
+      "name": "방패 조합 · 보수 (미국 주식·기술주·금 + 금·달러·국채)",
+      "on_shelf": true,
+      "invested_pct": 50.0,
+      "cash_pct": 50.0,
+      "changes": []
+    },
+    {
+      "id": "blend2-dualmom50-rebal50",
+      "name": "반등 준비 조합 · 중립 (미국 주식·기술주·금·단기채권)",
+      "on_shelf": true,
+      "invested_pct": 100.0,
+      "cash_pct": 0.0,
+      "changes": []
+    },
+    {
+      "id": "growth-blend-rebal50-trend50",
+      "name": "반반 균형 · 성장 (미국 주식·기술주·삼성전자)",
+      "on_shelf": true,
+      "invested_pct": 50.0,
+      "cash_pct": 50.0,
+      "changes": []
+    },
+    {
+      "id": "growth-blend-trend50-safe50",
+      "name": "방패 조합 · 성장 (미국 기술주·삼성전자 + 금·달러·국채)",
+      "on_shelf": true,
+      "invested_pct": 50.0,
+      "cash_pct": 50.0,
+      "changes": []
+    },
+    {
+      "id": "growth-blend-dualmom50-rebal50",
+      "name": "반등 준비 조합 · 성장 (미국 주식·기술주·금·삼성전자)",
+      "on_shelf": true,
+      "invested_pct": 100.0,
+      "cash_pct": 0.0,
+      "changes": []
+    },
+    {
+      "id": "stable-blend-rebal50-trend50",
+      "name": "반반 균형 · 기존 (미국 반도체·채권 + 헬스케어·고배당·미국 국채)",
+      "on_shelf": true,
+      "invested_pct": 75.0,
+      "cash_pct": 25.0,
+      "changes": []
+    },
+    {
+      "id": "income-blend-rebal50-trend50",
+      "name": "반반 균형 · 중립 (미국 배당·우량주·금 + 증권·헬스케어·미국 반도체)",
+      "on_shelf": true,
+      "invested_pct": 87.5,
+      "cash_pct": 12.5,
+      "changes": [
+        {
+          "action": "담기",
+          "from_pct": 0.0,
+          "to_pct": 12.5
+        },
+        {
+          "action": "비중 조절",
+          "from_pct": 12.5,
+          "to_pct": 25.0
+        }
+      ]
+    },
+    {
+      "id": "stable-blend-trend50-safe50",
+      "name": "방패 조합 · 기존 (헬스케어·고배당·미국 반도체·미국 국채 + 금·달러·국채)",
+      "on_shelf": true,
+      "invested_pct": 75.0,
+      "cash_pct": 25.0,
+      "changes": []
+    },
+    {
+      "id": "income-blend-trend50-safe50",
+      "name": "방패 조합 · 중립 (증권·헬스케어·미국 배당·미국 반도체 + 금·달러·국채)",
+      "on_shelf": true,
+      "invested_pct": 87.5,
+      "cash_pct": 12.5,
+      "changes": [
+        {
+          "action": "담기",
+          "from_pct": 0.0,
+          "to_pct": 12.5
+        },
+        {
+          "action": "담기",
+          "from_pct": 0.0,
+          "to_pct": 12.5
+        }
+      ]
+    },
+    {
+      "id": "income-blend-dualmom50-rebal50",
+      "name": "반등 준비 조합 · 보수 (미국 주식·기술주·금 + 헬스케어·미국 배당·우량주)",
+      "on_shelf": true,
+      "invested_pct": 100.0,
+      "cash_pct": 0.0,
+      "changes": []
+    },
+    {
+      "id": "blend-rebal50-trend50",
+      "name": "반반 균형 · 기본 (5가지 골고루)",
+      "on_shelf": true,
+      "invested_pct": 70.0,
+      "cash_pct": 30.0,
+      "changes": []
+    },
+    {
+      "id": "blend-trend50-safe50",
+      "name": "방패 조합 · 기본 (5가지 골고루)",
+      "on_shelf": true,
+      "invested_pct": 70.0,
+      "cash_pct": 30.0,
+      "changes": []
+    },
+    {
+      "id": "blend-dualmom50-rebal50",
+      "name": "반등 준비 조합 · 기본 (5가지 골고루)",
+      "on_shelf": true,
+      "invested_pct": 100.0,
+      "cash_pct": 0.0,
+      "changes": []
+    }
+  ],
+  "changes_count": 6
+}
